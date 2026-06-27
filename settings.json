@@ -6,8 +6,10 @@
     "type": "offline"
   },
   "server": {
-    "ip": "7L_SMP_is_real.aternos.me",
-    "port": 62213,
+    "ip": "SurvivalSMP-VKij.aternos.me",
+    "port": 44093
+
+,
     "version": "",
     "try-creative": false
   },
@@ -22,7 +24,7 @@
       "enabled": true,
       "password": "chalol78"
     },
-    "anti-afk": {
+    "anti-afk": {true
       "enabled": true,
       "sneak": true
     },
